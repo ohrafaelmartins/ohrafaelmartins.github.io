@@ -13,52 +13,58 @@
 <body>
   <main class="terminal">
     <header>
-      <p class="prompt" aria-hidden="true">rafael@joinville:~$ whoami</p>
+      <div class="topbar">
+        <p class="prompt" aria-hidden="true">rafael@joinville:~$ whoami</p>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
       <h1>Rafael Martins</h1>
-      <p class="role" aria-label="SRE e DevOps Engineer">
+      <p class="role">
         <span id="typed" aria-hidden="true"></span><span class="cursor" aria-hidden="true"></span>
       </p>
     </header>
 
     <section aria-labelledby="sobre">
-      <h2 id="sobre"><span aria-hidden="true">#</span> sobre</h2>
-      <p>
+      <h2 id="sobre"><span aria-hidden="true">#</span> <span data-i18n="nav.about">sobre</span></h2>
+      <p data-i18n="about.p1">
         SRE / DevOps com mais de 10 anos em tecnologia. Trabalho com confiabilidade
         de plataformas, automação, infraestrutura como código e observabilidade.
         Também desenvolvo aplicações full stack com PHP, Go, Python, JavaScript,
         React, Vue e Angular.
       </p>
-      <p>
+      <p data-i18n="about.p2">
         Reduzi ruído de alertas em até 90%, economizei mais de USD 70.000 por ano
         em AWS e sustentei ambientes com uptime acima de 98%.
       </p>
     </section>
 
     <section aria-labelledby="stacks">
-      <h2 id="stacks"><span aria-hidden="true">#</span> stacks</h2>
+      <h2 id="stacks"><span aria-hidden="true">#</span> <span data-i18n="nav.stacks">stacks</span></h2>
       <ul class="stack-list">
-        <li><span class="label">cloud</span> AWS (EC2, EKS, ECS, Lambda, RDS, S3, VPC, IAM)</li>
-        <li><span class="label">containers</span> Kubernetes, EKS, ECS, Docker, Helm</li>
-        <li><span class="label">iac</span> Terraform, Terragrunt, Ansible</li>
-        <li><span class="label">ci/cd</span> GitHub Actions, Jenkins, GitLab CI</li>
-        <li><span class="label">observabilidade</span> Datadog, Grafana, CloudWatch, Zabbix, Prometheus, New Relic</li>
-        <li><span class="label">linguagens</span> PHP, Go, Python, JavaScript, C#, Delphi, Bash</li>
-        <li><span class="label">frontend</span> React, Vue, Angular, HTML, CSS</li>
-        <li><span class="label">dados</span> PostgreSQL, MySQL, SQL Server, Aurora, DynamoDB</li>
+        <li><span class="label" data-i18n="label.cloud">cloud</span> AWS (EC2, EKS, ECS, Lambda, RDS, S3, VPC, IAM)</li>
+        <li><span class="label" data-i18n="label.containers">containers</span> Kubernetes, EKS, ECS, Docker, Helm</li>
+        <li><span class="label" data-i18n="label.iac">iac</span> Terraform, Terragrunt, Ansible</li>
+        <li><span class="label" data-i18n="label.cicd">ci/cd</span> GitHub Actions, Jenkins, GitLab CI</li>
+        <li><span class="label" data-i18n="label.observability">observabilidade</span> Datadog, Grafana, CloudWatch, Zabbix, Prometheus, New Relic</li>
+        <li><span class="label" data-i18n="label.languages">linguagens</span> PHP, Go, Python, JavaScript, C#, Delphi, Bash</li>
+        <li><span class="label" data-i18n="label.frontend">frontend</span> React, Vue, Angular, HTML, CSS</li>
+        <li><span class="label" data-i18n="label.data">dados</span> PostgreSQL, MySQL, SQL Server, Aurora, DynamoDB</li>
       </ul>
     </section>
 
     <section aria-labelledby="contato">
-      <h2 id="contato"><span aria-hidden="true">#</span> contato</h2>
+      <h2 id="contato"><span aria-hidden="true">#</span> <span data-i18n="nav.contact">contato</span></h2>
       <ul class="links">
-        <li><a href="mailto:martins.rafael025@gmail.com">e-mail</a></li>
+        <li><a href="mailto:martins.rafael025@gmail.com" data-i18n="contact.email">e-mail</a></li>
         <li><a href="https://www.linkedin.com/in/ohrafaelmartins/" rel="me">linkedin</a></li>
         <li><a href="https://github.com/ohrafaelmartins" rel="me">github</a></li>
       </ul>
     </section>
 
     <footer>
-      <p><span aria-hidden="true">$</span> echo "obrigado pela visita"</p>
+      <p><span aria-hidden="true">$</span> <span data-i18n="footer.line">echo "obrigado pela visita"</span></p>
     </footer>
   </main>
 </body>

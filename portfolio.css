@@ -43,6 +43,46 @@ body {
   font-size: 0.9rem;
 }
 
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.topbar .prompt {
+  margin: 0;
+}
+
+.lang-switch {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.lang-switch button {
+  appearance: none;
+  border: 1px solid #1b2a38;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  padding: 0.15rem 0.45rem;
+  cursor: pointer;
+  transition: color 120ms ease, border-color 120ms ease;
+}
+
+.lang-switch button:hover {
+  color: var(--text);
+}
+
+.lang-switch button.active {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 h1 {
   margin: 0;
   font-size: clamp(2rem, 7vw, 3rem);
