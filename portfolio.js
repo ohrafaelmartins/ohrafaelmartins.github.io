@@ -150,8 +150,7 @@ buttons.forEach((button) => {
 });
 
 const saved = localStorage.getItem('site-lang');
-const browserLanguage = navigator.language.toLowerCase().startsWith('en') ? 'en' : 'pt';
-const initial = saved === 'pt' || saved === 'en' ? saved : browserLanguage;
+const initial = saved === 'pt' || saved === 'en' ? saved : 'en';
 
 setLanguage(initial);
 
